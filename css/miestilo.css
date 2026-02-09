@@ -1,0 +1,984 @@
+#navbar {
+    background-color: #e0dcd0;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.image-size {
+    font-size: small;
+}
+
+#navbar a {
+    color: #2d221c;
+}
+
+#welcome {
+    background-image: url('../img/bienvenida.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-left: 400px;
+    padding-right: 400px;
+}
+
+#welcome h1 {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    color: #e9dcb7;
+    line-height: 80px;
+    padding: 20px;
+}
+
+#welcome p {
+    font-family: "poppins";
+    color: white;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+#welcome button {
+    font-family: "poppins";
+    font-weight: bold;
+    background-color: #e0dcd0;
+    color: #462921;
+    border: none;
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 10px;
+}
+
+#historia {
+    background-image: url('../img/historiafondo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 250px;
+    padding-bottom: 70px;
+}
+
+#historia h1 {
+    line-height: 80px;
+}
+
+.league_historia {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 120px;
+}
+
+.colorcrema {
+    color: #e9dcb7;
+}
+
+@font-face {
+    font-family: 'Kuchek';
+    src: url('../fonts/Kuchek_PersonalUse.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.kuchek_historia {
+    font-family: "Kuchek";
+    font-size: 110px;
+}
+
+#historia p {
+    color: white;
+    padding-right: 300px;
+    font-family: "poppins";
+    font-size: normal;
+}
+
+
+.kuchek {
+    font-family: "Kuchek";
+    font-size: 130px;
+}
+
+.league {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 150px;
+}
+
+
+#concepto {
+    padding-top: 50px;
+    padding-bottom: 80px;
+    background-color: #2d221c;
+}
+
+.redondezimg {
+    border-radius: 40px;
+}
+
+.league_concepto {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 85px;
+    margin-left: 220px;
+    margin-top: 11px;
+    text-decoration: none;
+
+}
+
+.league_concepto2 {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 80px;
+    margin-top: -30px;
+
+
+}
+
+.kuchek_concepto {
+    font-family: "Kuchek";
+    font-size: 98px;
+}
+
+#concepto p {
+    color: white;
+    font-size: normal;
+    font-family: "poppins";
+}
+
+#seleccionlibros {
+    background-image: url("../img/fondo_seleccion.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 130px;
+    padding-bottom: 150px;
+    height: auto;
+
+}
+
+.marronoscuro {
+    color: #2d221c;
+}
+
+.kuchek_seleccion {
+    font-family: "Kuchek";
+    font-size: 98px;
+
+}
+
+.poppins_seleccion {
+    font-family: poppins;
+}
+
+.league_seleccion {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    margin-top: -45px;
+
+}
+
+#seleccionlibros p {
+    color: #2d221c;
+    font-size: 16px;
+    font-family: "poppins";
+    font-size: normal;
+}
+
+#seleccionlibros button {
+    font-family: "poppins";
+    font-weight: bold;
+    background-color: #462921;
+    color: #e9dcb7;
+    border: none;
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.marginiz {
+    margin-left: 08px;
+}
+
+#tulibro {
+    background-color: #e0dcd0;
+    padding-bottom: 90px;
+    padding-top: 40px;
+}
+
+#tulibro h3 {
+    font-family: "Kuchek";
+    color: #2d221c
+}
+
+#tulibro h5 {
+    font-family: "poppins";
+    font-size: normal;
+    font-weight: bolder;
+    padding-top: 10px;
+}
+
+#tulibro p {
+    font-style: italic;
+}
+
+.league_tulibro {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    color: #2d221c;
+
+}
+
+.lineaimg {
+    margin-top: -40px;
+    margin-bottom: 50px;
+}
+
+#tulibro button {
+    font-family: "poppins";
+    font-weight: bold;
+    background-color: #462921;
+    color: #e9dcb7;
+    border: none;
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 10px;
+    margin-top: 05px;
+
+}
+
+.paddingrw {
+    padding-top: 60px;
+}
+
+
+
+.league_tulibro {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    color: #2d221c;
+
+}
+
+#nuestrocafe {
+    background-image: url('../img/Bg_nuestrocafe.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 90px;
+    padding-bottom: 200px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.kuchek_nuestrocafe {
+    font-family: "Kuchek";
+    font-size: 200px;
+    color: #e9dcb7;
+    padding-left: 100px;
+    padding-top: 100px;
+}
+
+.league_nuestrocafe {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 200px;
+    color: #e9dcb7;
+    padding-left: 400px;
+
+
+}
+
+#nuestrocafe p {
+    color: #2d221c;
+    font-size: 20px;
+    font-family: "poppins";
+    font-size: normal;
+    padding-left: 300px;
+    padding-top: 250px;
+    line-height: 30px;
+}
+
+.titulo_nc {
+    line-height: 80px;
+}
+
+.promociones_league {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    color: #2d221c;
+    margin-top: 450px;
+}
+
+.promociones_esp {
+    font-family: "Kuchek";
+    font-size: 120px;
+    color: #2d221c;
+    padding-left: 150px;
+    line-height: 30px;
+}
+
+#promos {
+    background-image: url('../img/bg_promos.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+    padding-bottom: 200px;
+
+}
+
+.texto_carrusel {
+    padding-bottom: 50px;
+
+
+}
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.poppins-thin-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.poppins-extralight-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.poppins-light-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.poppins-regular-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.poppins-medium-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.poppins-semibold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.poppins-bold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.poppins-extrabold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.poppins-black-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.texto_promo {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 30px;
+}
+
+.button_promos {
+    font-family: "poppins";
+    font-weight: normal;
+    font-size: 20px;
+    background-color: #462921;
+    color: #e9dcb7;
+    border: none;
+    border-radius: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-left: 480px;
+    margin-top: 20px;
+
+}
+
+#menu {
+    background-color: #2d221c;
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+
+.drinks {
+    font-family: "Kuchek";
+    font-size: 200px;
+    color: #e9dcb7;
+    line-height: 30px;
+    padding-bottom: 40px;
+}
+
+.drinks_name {
+    font-family: "League Spartan", sans-serif;
+    font-size: 30px;
+    color: #e9dcb7;
+    line-height: 30px;
+}
+
+.espacio_menu {
+    padding-top: 100px;
+}
+
+
+#nuestrosespacios {
+    background-color:#e0dcd0
+}
+
+.kuchek_nuestroesp {
+    font-family: "Kuchek";
+    font-size: 200px;
+    color:#462921;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.league_nuestroesp {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 200px;
+    color: #462921;
+    text-align: center;
+    line-height: 60px;
+}
+
+.texto_nuestroesp {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    color: #462921;
+    font-weight: 300px;
+    font-size: 20px;
+}
+
+.espace {
+    margin-top: 100px;
+}
+
+.fila_uno {
+    background-color: #977563;
+}
+
+.fila_dos {
+    background-color: #683d31;
+}
+
+.fila_tres {
+    background-color: #2d221c;
+}
+
+.nuestras_areas_uno {
+    font-family: "League Spartan";
+    font-size: 70px;
+    color: #e0dcd0;
+    padding-top: 100px;
+    text-align: left;
+}
+
+.nuestras_areas_dos {
+    font-family: "League Spartan";
+    font-size: 70px;
+    color: #e0dcd0;
+    padding-top: 100px;
+    text-align: right;
+}
+
+.areas_p_uno {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    color: #e0dcd0;
+    font-weight: 300px;
+    font-size: 20px;
+    padding-right: 100px;
+    padding-top: 30px;
+}
+
+.areas_p_dos {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    color: #e0dcd0;
+    font-weight: 300px;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-top: 50px;
+    text-align: right;
+}
+
+.reserva {
+    background-color: #2d221c;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.reserva_texto {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    color: #e0dcd0;
+    font-weight: 50px;
+    font-size: 20px;
+    padding-top: 50px;
+}
+
+.buton_reserva {
+    font-family: "poppins";
+    font-weight: normal;
+    font-size: 20px;
+    background-color: #e0dcd0;
+    color: #462921;
+    border: none;
+    border-radius: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 20px;
+
+}
+
+/* CSS de sectio eventos */
+
+#eventos {
+    background-color: #2d221c;
+    padding-top: 50px;
+}
+
+.texto_izquierda {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    padding-left: 7%;
+
+    text-align: left;
+}
+
+.kuchek_conoce {
+    font-family: "Kuchek";
+    font-size: 85px;
+    color: #e9dcb7;
+
+}
+
+.league_eventos {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 200px;
+    margin-top: -45px;
+    color: #e9dcb7;
+
+}
+
+.texto_eventos {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    color: #e0dcd0;
+    font-weight: 50px;
+    font-size: 25px;
+    padding-bottom: 50px;
+}
+
+.texto_blanco {
+    color: white;
+}
+
+.titulos_carrusel {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 50px;
+
+    padding-bottom: 20px;
+}
+
+.texto_carrusel {
+    font-family: "poppins";
+    font-weight: normal;
+    font-size: 20px;
+}
+
+.boton_inscripcion {
+    font-family: "poppins";
+    font-weight: normal;
+    font-size: 20px;
+    background-color: #e0dcd0;
+    color: #462921;
+    border: none;
+    border-radius: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 20px;
+}
+
+/* CSS de sectio testimonios */
+#Testimonios {
+    background-color: #2d221c;
+}
+
+.texto_derecha {
+    text-align: right;
+}
+
+.kuchek_testimonio {
+    font-family: "Kuchek";
+    font-size: 90px;
+    color: #e0dcd0;
+    padding-top: 50px;
+}
+
+.league_clientes {
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 55px;
+    margin-top: -45px;
+    color: #e0dcd0;
+
+}
+
+.titulos_cards {
+    color: #462921;
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#c {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+
+
+}
+
+.iconos {
+    font-size: 20px;
+    color: #462921;
+}
+
+.card-testimonio {
+    margin-top: 20px;
+    margin-bottom: 90px;
+    padding-bottom: 20px;
+}
+
+.formulario {
+    background-color: #e5ddd0;
+    padding: 40px;
+    border-radius: 40px;
+    color: #2d1e17;
+    margin-top: 150px;
+}
+
+.rating-estrellas {
+    font-size: 2.5rem;
+    line-height: 1;
+    color: #4a342a;
+    margin-bottom: 10px;
+}
+
+.rating-estrellas span {
+    margin-right: 5px;
+}
+
+.botn_submit {
+    font-family: "poppins";
+    font-weight: normal;
+    font-size: 20px;
+    background-color: #462921;
+    color: #e0dcd0;
+    border: none;
+    border-radius: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 20px;
+}
+
+.fondogranoscafe {
+    background-image: url('../img/fondogranoscafe.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: relative;
+    padding-top: 100px;
+    padding-bottom: 200px;
+}
+
+.oval_horario {
+    display: inline-block;
+    padding: 5px 60px;
+    background-color: #e9dcb7;
+    color: #2d221c;
+    border-radius: 999px;
+    font-size: 100px;
+    font-family: "kuchek", sans-serif;
+    font-weight: bold;
+}
+
+
+.paddingsection_horario {
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+
+.padding_horario_independiente{
+    padding-top: 20px;
+}
+
+.deatencion {
+    font-family: "League Spartan";
+    font-size: 80px;
+    color: #e9dcb7;
+    padding-bottom: 50px;
+}
+
+.descripcion_horario{
+    display: inline-block;
+    padding: 20px 60px;
+    background-color: #200a0a;
+    color: #e9dcb7;
+    border-radius: 999px;
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.padding_tabla{
+    background-color: #2d221c;
+
+    padding-bottom: 100px;
+}
+
+
+.card_horario{
+    display: block;
+    padding: 20px 60px;
+    background-color: #2d221c;
+    color: #e9dcb7;
+    border-radius: 999px;
+    border-color: #e9dcb7;
+    border: 3px solid;
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.card_horario_dos{
+    display: block;
+    padding: 20px 60px;
+    background-color: #2d221c;
+    color: #e9dcb7;
+    border-radius: 50px;
+    border-color: #e9dcb7;
+    border: 3px solid;
+    font-size: 30px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.sectionseparador{
+    background-color: #2d221c;
+    padding-bottom: 100px;
+
+}
+
+.tituloseparador{
+    font-family: "Poppins", sans-serif;
+    color: #e0dcd0;
+    font-size: 40px;
+}
+
+
+
+
+.hrblanco {
+    border: none;              
+    height: 8px; 
+    color: #e0dcd0;              
+    background-color: #e0dcd0;
+    margin:  0;
+    border-radius: 999px; 
+    opacity: 0.8;
+    margin-top: 20px;     
+}
+
+.aromidilibri{
+    font-family: "Kuchek";
+    font-size: 80px;
+    color: #e9dcb7;
+    margin-bottom: 40px;
+    line-height: 70px;
+}
+
+.fondocontacto {
+    background-image: url('../img/fondoform.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+    padding-bottom: 200px;
+}
+
+.titulocontacto{
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    color: #e9dcb7;
+}
+
+.titulocontacto2{
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    color: #e9dcb7;
+}
+
+.textocontacto{
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.columnaform{
+    display: block;
+    padding: 20px 60px;
+    background-color: #2d221c;
+    color: #e9dcb7;
+    border-radius: 16px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 50px;
+}
+
+.boton_enviar{
+    font-family: "Kuchek";
+    font-size: 20px;
+    background-color: #e9dcb7;
+    color: #2d221c;
+}
+
+.fondofinal{
+    background-color: #e0dcd0;
+    padding: 50px;
+}
+
+.titulofooter{
+    font-family: "Poppins", sans-serif;
+    color: #2d221c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.iconofooter{
+    font-size: 20px;
+    color: #2d221c;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.textofooter{
+    font-family: "Poppins", sans-serif;
+    color: #2d221c;
+    font-size: 10px;
+}
+
+.iconograndefooter{
+    font-size: 20px;
+    color: #2d221c;
+    padding-left: 10px;
+    font-weight: bold;
+}
+
+
+.hrfooter {
+    border: none;              
+    height: 1px; 
+    color: #2d221c;              
+    background-color: #2d221c;
+    margin:  0;
+    border-radius: 999px; 
+    opacity: 0.8;
+    margin-top: 20px; 
+}
+       
